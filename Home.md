@@ -2,3 +2,4 @@ DiscordMusic is a music updater for Spotify, iTunes, Winamp, foobar2000, and VLC
 
 ### Table of Contents
 [Installation](Installation)
+[Required Files](Required Files)
