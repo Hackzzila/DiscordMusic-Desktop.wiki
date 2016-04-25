@@ -1,0 +1,1 @@
+If you need help come over to our [channel on Global Bot Help](https://discord.gg/0wMaEC0L84Jlpi34)!
